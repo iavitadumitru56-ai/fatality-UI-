@@ -100,7 +100,7 @@ choose.
 If you package it as a ModuleScript, the expected usage is:
 
 ``` lua
-local Fatality = require(path.to.Fatality)
+local Fatality = loadstring(game:HttpGet("https://raw.githubusercontent.com/iavitadumitru56-ai/fatality-UI-/refs/heads/main/UI%20sorse"))()
 ```
 
 If you distribute the source through a hosted loader, replace the line
@@ -113,7 +113,7 @@ The following example demonstrates the public API structure used by the
 library:
 
 ``` lua
-local Fatality = require(path.to.Fatality)
+local Fatality = loadstring(game:HttpGet("https://raw.githubusercontent.com/iavitadumitru56-ai/fatality-UI-/refs/heads/main/UI%20sorse"))()
 
 -- Optional intro animation
 Fatality:Loader({
